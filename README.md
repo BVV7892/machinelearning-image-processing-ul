@@ -20,10 +20,11 @@ All notebooks include full code, rendered outputs, visualizations, and written a
 | [`01_grayscale_quantization.ipynb`](image-processing/01_grayscale_quantization.ipynb) | Bit-depth reduction and custom 1-bit / 3-bit grayscale quantization (`OpenCV`, `NumPy`, `PIL`). |
 | [`02_bicubic_interpolation_from_scratch.ipynb`](image-processing/02_bicubic_interpolation_from_scratch.ipynb) | **Bicubic image interpolation implemented from scratch** using custom cubic spline weighting kernels (`OpenCV`, `NumPy`). |
 | [`03_histogram_equalisation.ipynb`](image-processing/03_histogram_equalisation.ipynb) | **Histogram equalisation** implementation, contrast analysis, and written performance evaluation (`OpenCV`, `scikit-image`, `NumPy`). |
+| [`04_final_assignment_pollen_segmentation.ipynb`](image-processing/04_final_assignment_pollen_segmentation.ipynb) | **Final Project (Digital Image Processing)**: 24-cell, 10-plot computer vision pipeline on high-resolution microscopy images covering ROI selection, grayscale/histogram analysis, spatial noise-reduction filtering, and pollen particle segmentation (`OpenCV`, `scikit-image`, `SciPy`, `NumPy`, `Pandas`). |
 
 ## Tech Stack
 - **Languages:** Python 3
-- **ML & Data:** `NumPy`, `Pandas`, `scikit-learn`, `Matplotlib`, `Seaborn`, `Plotly`
+- **ML & Data:** `NumPy`, `Pandas`, `SciPy`, `scikit-learn`, `Matplotlib`, `Seaborn`, `Plotly`
 - **Computer Vision / Image Processing:** `OpenCV (cv2)`, `scikit-image`, `Pillow`
 
 ## Author
